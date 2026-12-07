@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam Ramos | Life Outdoors</title>
+    <!-- YouTube embeds need the page to send a referrer, or they show "Error 153" -->
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Merriweather:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <!-- Tableau embedding API (for the live, interactive graph) -->
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+    <!-- Site banner: navigation back to the professional pages -->
+    <header class="site-banner theme-outdoors">
+        <a class="banner-brand" href="index.html">Sam Ramos</a>
+        <nav class="banner-links" aria-label="Site pages">
+            <a href="index.html">Home</a>
+            <a href="fromscratch.html" class="current" aria-current="page">Life Outdoors</a>
+            <a href="webapp.html">Kaiju Run</a>
+        </nav>
+    </header>
+
+    <!-- Hero / header block -->
+    <div class="hero" id="top">
+        <h1>Life Outdoors</h1>
+        <p class="tagline">Soccer, hiking, surfing, and anything that gets me outside.</p>
+    </div>
+
+    <!-- On-page anchors (table of contents) -->
+    <div class="toc">
+        <span>Jump to:</span>
+        <a href="#why">Why I Love the Outdoors</a>
+        <a href="#favorites">My Favorites</a>
+        <a href="#surfing">Surfing</a>
+        <a href="#scuba">Scuba Diving</a>
+        <a href="#soccer">Soccer Stats</a>
+    </div>
+
+    <div class="container">
+
+        <!-- Why -->
+        <div class="card" id="why">
+            <h2>Why I Love the Outdoors</h2>
+            <p>
+                My favorite place to be is outside. Whether I'm on a soccer field, on a trail,
+                or out on the water, being outdoors helps me reset, stay active, and enjoy time
+                with friends and family. Some of my best memories come from days spent outside.
+            </p>
+            <img src="assets/img/Iceland2.JPG" alt="Hikers walking through an ice cave in Iceland, with mountains visible through the cave opening" class="photo">
+            <blockquote class="quote">
+                &ldquo;In every walk with nature one receives far more than he seeks.&rdquo;
+                <cite>&mdash; John Muir</cite>
+            </blockquote>
+        </div>
+
+        <!-- Nested lists: unordered list inside an ordered list -->
+        <div class="card" id="favorites">
+            <h2>My Favorite Ways to Get Outside</h2>
+            <ol>
+                <li>
+                    <strong>Soccer</strong>
+                    <ul>
+                        <li>Pickup games with friends</li>
+                        <li>Intramural and rec leagues</li>
+                        <li>Watching big international matches</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Hiking</strong>
+                    <ul>
+                        <li>Mountain trails close to home in Utah</li>
+                        <li>Sunrise and sunset hikes</li>
+                        <li>Exploring new places while traveling</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Surfing</strong>
+                    <ul>
+                        <li>Catching waves whenever I'm near the ocean</li>
+                        <li>Learning from watching great surf films</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Scuba Diving</strong>
+                    <ul>
+                        <li>Exploring what's beneath the surface</li>
+                        <li>Night dives with a dive light</li>
+                        <li>Diving with friends and family</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <!-- Embedded YouTube video -->
+        <div class="card" id="surfing">
+            <h2>Surfing</h2>
+            <p>
+                Surfing is equal parts patience and adrenaline. Here's a surf film that captures
+                why I love being out on the water:
+            </p>
+            <div class="video">
+                <iframe
+                    src="https://www.youtube.com/embed/tHskNTfTSF4"
+                    title="No Fixed Address - Billabong surf film"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+            </div>
+            <p class="caption">
+                Video not loading? <a href="https://www.youtube.com/watch?v=tHskNTfTSF4" target="_blank" rel="noopener">Watch it on YouTube</a>.
+            </p>
+        </div>
+
+        <!-- Scuba diving + photo gallery -->
+        <div class="card" id="scuba">
+            <h2>Scuba Diving</h2>
+            <p>
+                Surfing keeps me on top of the water, but scuba diving takes me under it. There's
+                nothing like the calm of breathing underwater and seeing a whole world most people
+                never get to see. Night dives are some of my favorites: everything goes quiet and
+                the only light comes from your dive light.
+            </p>
+            <div class="gallery">
+                <figure>
+                    <img src="assets/img/Scuba2.JPG" alt="A group of divers in wetsuits and gear smiling on the beach at night">
+                    <figcaption>Suited up for a night dive with the crew</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/img/Scuba3.jpg" alt="Divers floating at the surface next to a dive flag near an old pier">
+                    <figcaption>Heading out past the old pier</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/img/Scuba1.JPG" alt="A diver lit up by a dive light in the dark water">
+                    <figcaption>Exploring underwater by dive light</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <!-- Live, interactive Tableau graph -->
+        <div class="card" id="soccer">
+            <h2>Soccer by the Numbers</h2>
+            <p>
+                I love soccer, so here's an interactive look at FIFA World Cup match history.
+                Hover over and click the chart to explore it.
+            </p>
+            <div class="tableau" id="tableauBox">
+                <tableau-viz
+                    id="tableauViz"
+                    src="https://public.tableau.com/views/FifaMatches/FifaMatches"
+                    toolbar="bottom"
+                    hide-tabs>
+                </tableau-viz>
+            </div>
+            <p class="caption">
+                Visualization: "The FIFA Landscape" by Harpreet Ghuman on Tableau Public.
+            </p>
+        </div>
+
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
+    </div>
+
+    <div class="footer">
+        <p>&copy; Sam Ramos 2026 &middot; <a href="index.html">Back to my professional site</a></p>
+    </div>
+
+    <!-- Shrink the Tableau dashboard to fit its section (it has a fixed size) -->
+    <script>
+        (function () {
+            const box = document.getElementById("tableauBox");
+            const viz = document.getElementById("tableauViz");
+
+            function fitTableau() {
+                const frame = viz.querySelector("iframe") ||
+                    (viz.shadowRoot && viz.shadowRoot.querySelector("iframe"));
+                // Measure the dashboard at its real size
+                viz.style.transform = "none";
+                const naturalWidth = frame ? frame.offsetWidth : viz.scrollWidth;
+                const naturalHeight = frame ? frame.offsetHeight : viz.scrollHeight;
+                if (!naturalWidth || !naturalHeight) return;
+                const scale = Math.min(1, box.clientWidth / naturalWidth);
+                viz.style.transform = "scale(" + scale + ")";
+                box.style.height = (naturalHeight * scale) + "px";
+            }
+
+            viz.addEventListener("firstinteractive", fitTableau);
+            window.addEventListener("resize", fitTableau);
+            // Backup in case the event fires before this script is ready
+            [1000, 3000, 6000].forEach(function (ms) { setTimeout(fitTableau, ms); });
+        })();
+    </script>
+</body>
+</html>

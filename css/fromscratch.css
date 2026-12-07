@@ -1,0 +1,219 @@
+/* ===== Page basics: custom background + fonts ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f2f7f8;
+    font-family: "Merriweather", Georgia, serif;
+    color: #23343b;
+    line-height: 1.7;
+}
+
+h1, h2 {
+    font-family: "Montserrat", Arial, sans-serif;
+    color: #0f5257;
+}
+
+a {
+    color: #1b7f86;
+}
+
+a:hover {
+    color: #2ab0a8;
+}
+
+/* ===== Hero header with a background image ===== */
+.hero {
+    background-image: linear-gradient(rgba(15, 61, 62, 0.55), rgba(15, 61, 62, 0.55)),
+                      url("../assets/img/Waves.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: 64px;
+    font-weight: 900;
+    margin: 0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.tagline {
+    color: #e3f4f3;
+    font-style: italic;
+    font-size: 20px;
+    margin: 10px 0 0;
+}
+
+/* ===== On-page anchor links ===== */
+.toc {
+    text-align: center;
+    padding: 16px;
+    background-color: #ffffff;
+    font-family: "Montserrat", Arial, sans-serif;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.toc span {
+    font-weight: 700;
+    color: #0f3d3e;
+    margin-right: 10px;
+}
+
+.toc a {
+    display: inline-block;
+    margin: 4px 10px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* ===== Content blocks ===== */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-top: 4px solid #2ab0a8;
+    border-radius: 10px;
+    padding: 24px 32px;
+    margin-bottom: 32px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.photo {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.caption {
+    font-size: 14px;
+    font-style: italic;
+    color: #5f7378;
+    text-align: center;
+}
+
+/* Outdoors quote */
+.quote {
+    margin: 28px 0 4px;
+    padding: 18px 24px;
+    background-color: #e8f6f5;
+    border-left: 4px solid #2ab0a8;
+    border-radius: 6px;
+    font-family: "Merriweather", Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #0f5257;
+}
+
+.quote cite {
+    display: block;
+    margin-top: 8px;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    color: #1b7f86;
+}
+
+/* Nested lists */
+ol li {
+    margin-bottom: 10px;
+}
+
+ol li ul {
+    list-style-type: square;
+    color: #3d5a60;
+}
+
+/* Scuba photo gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery figure {
+    margin: 0;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+.gallery figcaption {
+    font-size: 14px;
+    font-style: italic;
+    color: #5f7378;
+    text-align: center;
+    margin-top: 6px;
+}
+
+/* Responsive YouTube embed (16:9) */
+.video {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.video iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Tableau graph */
+.tableau {
+    width: 100%;
+    overflow: hidden;
+}
+
+.tableau tableau-viz {
+    display: block;
+    width: max-content;
+    transform-origin: top left;
+}
+
+.back-to-top {
+    text-align: center;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 700;
+}
+
+/* ===== Footer ===== */
+.footer {
+    background-color: #0f3d3e;
+    color: #e3f4f3;
+    text-align: center;
+    padding: 18px;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+.footer a {
+    color: #7fd8d0;
+}
